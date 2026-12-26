@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dev-switch-task"
+version = "0.1.0"
+description = "Local-first coding-agent continuity controller"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Dev Switch Task contributors" }]
+dependencies = []
+
+[project.scripts]
+dev-switch-task = "dev_switch_task:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["dev_switch_task", "dev_switch_live"]
